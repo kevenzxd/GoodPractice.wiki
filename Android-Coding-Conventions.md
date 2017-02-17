@@ -1,8 +1,8 @@
 This is an ongoing documents, which we will continue to add contents.
 
-1. [Base](#Base)
-2. [Improvement](#Improvement)
-3. [References](#References)
+1. [Base](# 1. Base)
+2. [Improvement](# 2. Improvement)
+3. [References](# 3. References)
 
 # 1. Base
 
@@ -13,4 +13,3 @@ This is an ongoing documents, which we will continue to add contents.
 # 2. Improvement
 
 # 3. References
-
