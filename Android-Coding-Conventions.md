@@ -1,7 +1,7 @@
 This is an ongoing documents, which we will continue to add contents.
 
-1. [Base](#1-Base)
-2. [Improvement](#2-Improvement)
+1. [Base](#1-base)
+2. [Improvement](#2-improvement)
 3. [References](#3-references)
 
 # 1. Base
