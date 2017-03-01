@@ -57,14 +57,10 @@ static final SomeMutableType[] EMPTY_ARRAY = {};
 enum SomeEnum { ENUM_CONSTANT }
 
 // Not constants
-static String nonFinal = "non-final";
+static String sNonFinal = "non-final";
+// If the variable is in local, name as local variable name. 
+// If the variable is s filed, name as filed. 
 final String nonStatic = "non-static";
-static final Set<String> mutableCollection = new HashSet<String>();
-static final ImmutableSet<SomeMutableType> mutableElements = ImmutableSet.of(mutable);
-static final ImmutableMap<String, SomeMutableType> mutableValues =
-    ImmutableMap.of("Ed", mutableInstance, "Ann", mutableInstance2);
-static final Logger logger = Logger.getLogger(MyClass.getName());
-static final String[] nonEmptyArray = {"these", "can", "change"};
 ```
 ### 1.1.4 Local variable names
 Local variable names are written in lowerCamelCase.
