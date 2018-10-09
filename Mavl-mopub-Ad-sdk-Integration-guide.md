@@ -99,8 +99,8 @@ android {
         implementation 'com.facebook.android:audience-network-sdk:4.28.1'
         implementation 'com.google.android.exoplayer:exoplayer:r2.4.4'
         implementation 'com.android.support:support-annotations:27.1.1'
+        implementation 'com.android.support:support-v4:27.1.1'// 26.+ ~ 27.+
         implementation 'com.android.support:recyclerview-v7:27.1.1'
-        implementation 'com.loopj.android:android-async-http:1.4.9'
         implementation 'com.google.code.gson:gson:2.8.0'
         // for mopub sdk -- end
 
@@ -150,7 +150,7 @@ public void onLowMemory() {
 -keep class com.google.gson.** { *; }
 
 #============= For Mavl SDK ===================
--keep class com.mavlink.ads.entity.** {
+-keep class com.mavlink.** {
     *;
 }
 
