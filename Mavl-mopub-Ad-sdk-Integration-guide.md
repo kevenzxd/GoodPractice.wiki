@@ -90,9 +90,9 @@ android {
 
         // for google firebase analytics
         implementation 'com.mopub.volley:mopub-volley:1.1.0'
-        implementation 'com.google.firebase:firebase-core:16.0.3'
+        implementation 'com.google.firebase:firebase-core:15.0.2'
         implementation 'com.google.firebase:firebase-ads:15.0.1'
-        implementation 'com.google.firebase:firebase-config:16.0.0'
+        implementation 'com.google.firebase:firebase-config:15.0.2'
 
         implementation "com.facebook.android:facebook-android-sdk:4.28.0"
 
