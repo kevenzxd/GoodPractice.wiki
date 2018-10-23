@@ -264,7 +264,27 @@ public void onCreate() {
 
 If add Appmonet supported, do as following, if not, ignore step 6.2.
 
-##### 6.2.1 Add in app/build.gradle
+##### 6.2.1 Add in download link
+
+Add in project/build.gradle
+``` Groovy
+allprojects {
+    repositories {
+        ...
+
+        // add the private bintray repository
+        maven {
+            url  "http://appmonet.bintray.com/MonetBidder"
+            credentials {
+                username 'androidsdk@appmonet'
+                password '8524be7aa419b4f729863dcf81fdd339b47862eb'
+            }
+        }
+    }
+}
+```
+
+Add in app/build.gradle
 
 ``` Groovy
 android {
