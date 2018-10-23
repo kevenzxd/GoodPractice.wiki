@@ -272,7 +272,7 @@ android {
         
         ...
     	// Add for appmonet
-        implementation 'com.monet:appmonet-mopub:3.1.2@aar'
+        implementation 'com.monet:appmonet-mopub:3.3.0@aar'
         ...
     
     }
