@@ -316,7 +316,7 @@ public void onCreate() {
 
 ``` Proguard
 #------AppMonet begin
--keep public class com.monet.** 
+-keep class com.monet.**{*;}
 -keep public class android.support.v4.content.ContextCompat{public *;}
 -keep public class android.webkit.JavascriptInterface
 -keepclassmembers class fqcn.of.javascript.interface.for.webview {public *;}
@@ -329,6 +329,17 @@ public void onCreate() {
 #------AppMonet end
 ```
 
+##### 6.2.4 Add in AndroidManifest.xml
+
+``` xml
+
+<application>
+...
+<meta-data android:name="appmonet.application.id"
+        android:value="@string/appmonet_appId" />
+...
+</application>
+```
 
 
 #### 6.3 AerServ supported
@@ -362,18 +373,6 @@ android {
     }
 }
 ```
-##### 6.2.4 Add in AndroidManifest.xml
-
-``` xml
-
-<application>
-...
-<meta-data android:name="appmonet.application.id"
-        android:value="@string/appmonet_appId" />
-...
-</application>
-```
-
 
 ##### 6.3.2 Add AerServ App id into AndroidManifest.xml
 
