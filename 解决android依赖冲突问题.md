@@ -57,3 +57,17 @@ implementation ("com.facebook.android:account-kit-sdk:4.28.0") {
 }
 ```
 
+``` gradle
+// for facebook account kit
+implementation ("com.facebook.android:account-kit-sdk:4.28.0") {
+    force = true
+}
+```
+
+```
+configurations.all {
+   resolutionStrategy {
+       force 'org.hamcrest:hamcrest-core:1.3'
+   }
+}
+```
