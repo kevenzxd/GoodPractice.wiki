@@ -90,7 +90,7 @@ android {
         implementation 'com.mopub.volley:mopub-volley:2.0.0'
 
         // for google firebase analytics
-        // Required: version
+        // Required: version: 15.0.1+
         implementation 'com.google.firebase:firebase-core:15.0.2'
         implementation 'com.google.firebase:firebase-ads:15.0.1'
         implementation 'com.google.firebase:firebase-config:15.0.2'
@@ -108,8 +108,8 @@ android {
         // Required: libs
         implementation 'com.android.support:support-annotations:27.1.1'
 
-        // Required: version
-        implementation 'com.android.support:support-v4:27.1.1'// 26.+ ~ 27.+
+        // Required: version: 26.+ ~ 27.+
+        implementation 'com.android.support:support-v4:27.1.1'
 
         // Required: libs
         implementation 'com.android.support:recyclerview-v7:27.1.1'
