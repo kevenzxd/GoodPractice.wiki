@@ -26,21 +26,26 @@ Remove mopub module from setting.gradle
 
 ```Groovy
 buildscript {
-
     repositories {
-        maven {
-            url "https://plugins.gradle.org/m2/"
-        }
-        jcenter()
-        maven { url "https://jitpack.io" }
         mavenCentral()
         google()
+        jcenter()
     }
-
     dependencies {
-        classpath 'com.android.tools.build:gradle:3.0.0'
 
-        classpath 'com.google.gms:google-services:3.1.1'
+        // No need match the version 100%, but should build successfully.
+
+        classpath 'com.android.tools.build:gradle:3.1.4'
+
+        classpath 'com.google.gms:google-services:4.0.1'
+    }
+}
+
+allprojects {
+    repositories {
+        mavenCentral()
+        google()
+        jcenter()
     }
 }
 ```
@@ -81,24 +86,35 @@ android {
     
         // for mopub sdk -- begin        
 
-        // for google firebase analytics
+        // Required: version
         implementation 'com.mopub.volley:mopub-volley:2.0.0'
 
+        // for google firebase analytics
+        // Required: version
         implementation 'com.google.firebase:firebase-core:15.0.2'
         implementation 'com.google.firebase:firebase-ads:15.0.1'
         implementation 'com.google.firebase:firebase-config:15.0.2'
 
+        // Required: version
         implementation ("com.facebook.android:audience-network-sdk:5.1.0") {
             transitive = true
             exclude group: 'com.google.android.exoplayer', module: 'exoplayer'
             exclude group: 'com.google.android.gms', module: 'play-services-ads'
         }
 
+        // Required: version
         implementation 'com.google.android.exoplayer:exoplayer:2.8.2'
 
+        // Required: libs
         implementation 'com.android.support:support-annotations:27.1.1'
+
+        // Required: version
         implementation 'com.android.support:support-v4:27.1.1'// 26.+ ~ 27.+
+
+        // Required: libs
         implementation 'com.android.support:recyclerview-v7:27.1.1'
+
+        // Required: libs
         implementation 'com.google.code.gson:gson:2.8.0'
         // for mopub sdk -- end
 
