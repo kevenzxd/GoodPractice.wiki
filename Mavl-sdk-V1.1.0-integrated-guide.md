@@ -88,9 +88,7 @@ android {
         implementation 'com.google.firebase:firebase-ads:15.0.1'
         implementation 'com.google.firebase:firebase-config:15.0.2'
 
-        implementation "com.facebook.android:facebook-android-sdk:4.28.0"
-
-        compile ("com.facebook.android:audience-network-sdk:5.1.0") {
+        implementation ("com.facebook.android:audience-network-sdk:5.1.0") {
             transitive = true
             exclude group: 'com.google.android.exoplayer', module: 'exoplayer'
             exclude group: 'com.google.android.gms', module: 'play-services-ads'
