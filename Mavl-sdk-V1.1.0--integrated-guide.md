@@ -12,6 +12,8 @@
 
 ## Guide
 
+Mavl aar V1.1.2 can support GMS AD 17.1.1.
+
 ### 1. Remove old mopub module
 
 Remove mopub module from setting.gradle
@@ -92,6 +94,7 @@ android {
         // for google firebase analytics
         // Required: version: 15.0.1+
         implementation 'com.google.firebase:firebase-core:15.0.2'
+        // Can use the version 17.1.1 of firebase-ads.
         implementation 'com.google.firebase:firebase-ads:15.0.1'
         implementation 'com.google.firebase:firebase-config:15.0.2'
 
