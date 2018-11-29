@@ -1,5 +1,12 @@
+## 升级Mavl AAR版本之后注意点
 
+在升级Mavl AAR版本为1.1.2之后，FB广告的行为有些改变，增加了Facebooknativebanner的样式。
 
+请大家在发版本之前，检查应用中，是否有banner样式的原生广告，如果有的话，跟赵庸联系，把相应的mopub id提供给她，并且替换一个新的广告ID。
+
+不需要查看的应用列表为：messenger, messenger pro, textfun, getins, antivirus, workout
+
+## Native Layout的定义问题
 1. native layout的定义问题
     由于我们使用的native layout为通用型布局，那么我们定义的时候，需要符合所有广告网络的政策需求
     1.1 [Google Policies](https://support.google.com/admob/answer/6329638): 
