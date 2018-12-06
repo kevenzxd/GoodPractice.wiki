@@ -32,6 +32,10 @@ android.util.AndroidRuntimeException: android.content.pm.PackageManager$NameNotF
 	at android.os.Handler.handleCallback(Handler.java:739)
 
 
-Root cause：https://stackoverflow.com/questions/29575313/namenotfoundexception-webview/29809338#29809338
+Root cause：
+
+https://stackoverflow.com/questions/29575313/namenotfoundexception-webview/29809338#29809338
+
+https://groups.google.com/forum/#!topic/google-admob-ads-sdk/k94v72E-7is
 
 更好的解决方案是提示用户升级googleplay的webview版本。
