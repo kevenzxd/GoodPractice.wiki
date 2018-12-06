@@ -34,7 +34,9 @@
     * The background of the ad must be not clickable. If you use the image element as the background of the ad, the image must be not clickable.
     * MediaView is required to render the main video or image asset in an ad. You can use ImageView to render the logo and app icon assets.
 
+
 ## 3. 加载广告：一定要在主线程中加载广告。
+
 
 # 2. 升级Mavl AAR版本之后注意点
 
