@@ -38,4 +38,6 @@ https://stackoverflow.com/questions/29575313/namenotfoundexception-webview/29809
 
 https://groups.google.com/forum/#!topic/google-admob-ads-sdk/k94v72E-7is
 
+https://developers.facebook.com/support/bugs/480871688779121/?disable_redirect=0:
+
 更好的解决方案是提示用户升级googleplay的webview版本。
