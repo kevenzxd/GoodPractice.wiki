@@ -32,21 +32,18 @@ Remove mopub module from setting.gradle
 buildscript {
 
     repositories {
+        google()
         maven {
             url "https://plugins.gradle.org/m2/"
         }
         jcenter()
         maven { url "https://jitpack.io" }
         mavenCentral()
-        google()
     }
 
     dependencies {
         classpath 'com.android.tools.build:gradle:3.0.0'
 
-        classpath 'com.novoda:bintray-release:0.7.0'
-        // NOTE: Do not place your application dependencies here; they belong
-        // in the individual module build.gradle files
         classpath 'com.google.gms:google-services:3.1.1'
     }
 }
@@ -201,11 +198,6 @@ android {
         
         implementation (name: 'flurry-support-release-*.*.*', ext: 'aar')
 
-        // Required for Flurry Analytics integration
-        implementation 'com.flurry.android:analytics:8.2.0@aar'
-        // Optional - If you want to use the Ads SDK
-        implementation 'com.flurry.android:ads:8.2.0@aar'
-
     	// End for flurry supported.
         ...
     
@@ -213,20 +205,7 @@ android {
 }
 ```
 
-##### 6.1.2 Add in AppApplication
-
-```Java
-@Override
-public void onCreate() {
-	// configure Flurry
-    FlurryAgent.setLogEnabled(false);
-
-    // init Flurry
-    FlurryAgent.init(this, FLURRY_API_KEY);
-}
-```
-
-##### 6.1.3 Add in proguard
+##### 6.1.2 Add in proguard
 
 ``` Proguard
 ##------------------------Start for Flurry--------------------
@@ -275,9 +254,10 @@ allprojects {
         // add the private bintray repository
         maven {
             url  "http://appmonet.bintray.com/MonetBidder"
+            // Apply the download account from account manager
             credentials {
-                username 'androidsdk@appmonet'
-                password '8524be7aa419b4f729863dcf81fdd339b47862eb'
+                username '***************'
+                password '***************'
             }
         }
     }
