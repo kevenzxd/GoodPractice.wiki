@@ -295,8 +295,12 @@ public void onCreate() {
 ##### 6.2.3 Add in proguard
 
 ``` Proguard
-#------AppMonet begin
--keep class com.monet.**{*;}
+##---------------------------Start for AppMonet--------------------------------
+-keep public class com.monet.** {
+   public protected *;
+   native <methods>;
+}
+
 -keep public class android.support.v4.content.ContextCompat{public *;}
 -keep public class android.webkit.JavascriptInterface
 -keepclassmembers class fqcn.of.javascript.interface.for.webview {public *;}
@@ -306,7 +310,12 @@ public void onCreate() {
 -keep class android.support.v4.content.LocalBroadcastManager{*;}
 -keep class android.support.v7.widget.** {*;}
 -keep class android.support.v7.app.ActionBar{*;}
-#------AppMonet end
+
+-keep class com.monet.bidder.core.*{
+   *;
+}
+
+##---------------------------End for AppMonet----------------------------------
 ```
 
 ##### 6.2.4 Add in AndroidManifest.xml
