@@ -86,7 +86,7 @@ android {
         // for mopub sdk -- begin        
 
         // for google firebase analytics
-        implementation 'com.mopub.volley:mopub-volley:1.1.0'
+        implementation 'com.mopub.volley:mopub-volley:2.0.0'
         implementation 'com.google.firebase:firebase-core:15.0.2'
         implementation 'com.google.firebase:firebase-ads:15.0.1'
         implementation 'com.google.firebase:firebase-config:15.0.2'
@@ -94,7 +94,7 @@ android {
         implementation "com.facebook.android:facebook-android-sdk:4.28.0"
 
         implementation 'com.facebook.android:audience-network-sdk:4.28.1'
-        implementation 'com.google.android.exoplayer:exoplayer:r2.4.4'
+        implementation 'com.google.android.exoplayer:exoplayer:2.8.2'
         implementation 'com.android.support:support-annotations:27.1.1'
         implementation 'com.android.support:support-v4:27.1.1'// 26.+ ~ 27.+
         implementation 'com.android.support:recyclerview-v7:27.1.1'
