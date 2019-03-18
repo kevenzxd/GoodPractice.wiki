@@ -529,6 +529,72 @@ protected void onDestroy() {
 
 ```
 
+#### 6.4 Smatto supported
+
+If add Smatto supported, do as following, if not, ignore step 6.4.
+
+#### 6.4.1 Add supported libs.
+
+copy smatto-support-release-*.*.*.aar and somaandroid-9.1.4-release.aar files into project
+
+``` groovy
+android {
+    dependencies {
+        
+        ...
+    	// Add for Smatto supported.
+        
+        implementation (name: 'smatto-support-release-*.*.*', ext: 'aar')
+        implementation (name: 'somaandroid-9.1.4-release', ext:'aar')
+
+    	// End for Smatto supported.
+        ...
+    
+    }
+}
+```
+
+#### 6.4.2 Add in proguard
+
+``` groovy
+# Start for smatto
+-assumenosideeffects class android.util.Log {
+    public static *** d(...);
+    public static *** v(...);
+    public static *** i(...);
+}
+
+-dontwarn com.smaato.soma.SomaUnityPlugin*
+-dontwarn com.millennialmedia**
+-dontwarn com.facebook.**
+
+# End for smatto
+```
+
+#### 6.5 APS supported
+
+If add APS supported, do as following, if not, ignore step 6.5.
+
+#### 6.5.1 Add supported libs.
+
+copy amazon-support-release-*.*.*.aar and DTBAndroidSDK-7.4.3.aar files into project
+
+``` groovy
+android {
+    dependencies {
+        
+        ...
+        // Add for APS
+
+        compile(name: 'DTBAndroidSDK-7.4.3', ext: 'aar')
+        compile(name: 'amazon-support-release-*.*.*', ext: 'aar')
+
+    	// End for Smatto supported.
+        ...
+    
+    }
+}
+```
 
 ### 7. Problems
 
