@@ -45,3 +45,14 @@
 请大家在发版本之前，检查应用中，是否有banner样式的原生广告，如果有的话，跟赵庸联系，把相应的mopub id提供给她，并且替换一个新的广告ID。
 
 不需要查看的应用列表为：messenger, messenger pro, textfun, getins, antivirus, workout
+
+# 3. 添加测试ID
+
+## Google test id:
+
+在log中过滤"builder", 找到log: 
+eg: "I Ads : Use AdRequest.Builder.addTestDevice("169FF11AC41B8F79CFACFEDBF0155E2F") to get test ads on this device."
+
+调用MoPubNativeAd.Builder.addGoogleTestId("169FF11AC41B8F79CFACFEDBF0155E2F");
+
+此方法目前可以给GoogleNative添加测试ID.
