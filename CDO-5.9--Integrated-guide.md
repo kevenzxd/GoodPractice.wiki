@@ -1,6 +1,25 @@
-In CDO 5.0+, CDO add some logics for GDPR and add some custom theme for calling hint ui, that means some new lib have been added into CDO aar, it causes lib conflict issues.
+In CDO 5.9+, CDO add some logics for GDPR and add some custom theme for calling hint ui, that means some new lib have been added into CDO aar, it causes lib conflict issues.
 
-Base on the doc of CDO: https://my.calldorado.com/cdo5_0_upgrade_guide.pdf
+Base on the doc of CDO: [CDO 集成文档](https://github.com/KKMobile/MavlArsenal/blob/master/Android/Ad_Sdk/Mopub/doc/cdo/integration_guide_1.8.pdf)
+
+Tips:
+
+1. The Caller SDK 5.8+ no longer needs permission to draw over other apps (overlay). However, the entry is
+still in our manifest. If you do not wish to have it requested, add the following entry in your Manifest:
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"
+tools:node="remove"/>
+
+2. Stable Activity entries
+By stable Activity we mean an Activity, which not only exist for a short moment like a Splash Activity. Caller
+SDK initialization requires server communication and hence some time to run. We need the context fed to
+the initialization method to not get destroyed while the initialization is taking place, or the initialization
+may fail until initialization is called again.
+Add the method to initialize The Caller SDK in typically the onCreate() method as follows:
+Calldorado.startCalldorado(this);
+Above method is available in different versions, which may provide feedback on when initialization is done
+or how the user responded to Optin and permissions using a callback. Optimally code to customize Aftercall
+colors and provide a better user experience if navigating from Aftercall to host app should be added to this
+Activity as well.
 
 We add the CDO into a prject, following is the change log about this patch.
 
