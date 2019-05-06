@@ -1,4 +1,4 @@
-In CDO 5.9+, CDO add some logics for GDPR and add some custom theme for calling hint ui, that means some new lib have been added into CDO aar, it causes lib conflict issues.
+In CDO 5.8+, CDO add some logics for GDPR and add some custom theme for calling hint ui, that means some new lib have been added into CDO aar, it causes lib conflict issues.
 
 Base on the doc of CDO: [CDO 集成文档](https://github.com/KKMobile/MavlArsenal/blob/master/Android/Ad_Sdk/Mopub/doc/cdo/integration_guide_1.8.pdf)
 
