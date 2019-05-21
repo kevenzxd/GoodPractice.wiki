@@ -21,6 +21,10 @@ or how the user responded to Optin and permissions using a callback. Optimally c
 colors and provide a better user experience if navigating from Aftercall to host app should be added to this
 Activity as well.
 
+3. Do not use target version as 28.
+
+4. Delay to initial CDO sdk to avoid ANR about CDO.
+
 We add the CDO into a prject, following is the change log about this patch.
 
 ``` java
