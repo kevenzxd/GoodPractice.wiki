@@ -169,6 +169,8 @@ public void onLowMemory() {
     *;
 }
 
+## Add it for log event
+-keep class com.google.firebase.** { *; }
 #============= End Mavl SDK ===================
 
 -keep class com.mopub.** {
