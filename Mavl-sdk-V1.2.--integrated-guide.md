@@ -584,6 +584,8 @@ android {
     public static *** i(...);
 }
 
+-keep public class  com.smaato.soma.** { *; }
+
 -dontwarn com.smaato.soma.SomaUnityPlugin*
 -dontwarn com.millennialmedia**
 -dontwarn com.facebook.**
