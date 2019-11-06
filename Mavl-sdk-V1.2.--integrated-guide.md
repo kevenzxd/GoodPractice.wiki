@@ -625,6 +625,8 @@ If add Fyber supported, do as following, if not, ignore step 6.5.
 
 Add Fyber support from link: https://developer.inner-active.com/docs/integrating-android
 
+**提示：使用7.3.3版本**
+
 copy fyber-support-release-1.*.*.aar files into project
 
 ``` groovy
