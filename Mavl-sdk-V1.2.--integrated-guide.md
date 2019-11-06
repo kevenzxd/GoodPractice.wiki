@@ -616,6 +616,30 @@ android {
     
     }
 }
+
+#### 6.6 Fyber supported
+
+If add Fyber supported, do as following, if not, ignore step 6.5.
+
+#### 6.6.1 Add supported libs.
+
+Add Fyber support from link: https://developer.inner-active.com/docs/integrating-android
+
+copy fyber-support-release-1.*.*.aar files into project
+
+``` groovy
+android {
+    dependencies {
+        
+        ...
+        // Add for Fyber
+        compile(name: 'fyber-support-release-1.*.*', ext: 'aar')
+    	// End for Fyber supported.
+        ...
+    
+    }
+}
+
 ```
 
 ### 7. Problems
