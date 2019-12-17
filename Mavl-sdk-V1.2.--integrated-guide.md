@@ -645,6 +645,42 @@ android {
 
 ```
 
+#### 6.7 Ogury supported
+
+If add Ogury supported, do as following, if not, ignore step 6.5.
+
+#### 6.7.1 Add supported libs.
+
+copy mopubevents-4.1.2.aar + ogury-4.3.6.aar files into project
+
+``` groovy
+android {
+    dependencies {
+        
+        ...
+        // Add for Ogury
+        compile(name: 'mopubevents-4.1.2', ext: 'aar')
+        compile(name: 'ogury-4.3.6', ext: 'aar')
+    	// End for Ogury supported.
+        ...
+    
+    }
+}
+
+```
+#### 6.7.2 Initial Ogury SDK.
+
+Add follows code into Application.onCreate().
+
+```
+    private final static String Ogury_App_ID = "OGY-xxxxxxxxxxxx";
+    private void initOgurySDK() {
+        Presage.getInstance().start(Ogury_App_ID, Context.this);
+    }
+```
+
+
+
 ### 7. Problems
 
 #### 7.1 升级com.loopj.android:android-async-http:1.4.9, 之后async http接口有变化，需要进行适配。
