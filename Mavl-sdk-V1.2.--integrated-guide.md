@@ -620,7 +620,7 @@ android {
 
 #### 6.6 Fyber supported
 
-If add Fyber supported, do as following, if not, ignore step 6.5.
+If add Fyber supported, do as following, if not, ignore step 6.6.
 
 #### 6.6.1 Add supported libs.
 
@@ -647,7 +647,7 @@ android {
 
 #### 6.7 Ogury supported
 
-If add Ogury supported, do as following, if not, ignore step 6.5.
+If add Ogury supported, do as following, if not, ignore step 6.7.
 
 #### 6.7.1 Add supported libs.
 
