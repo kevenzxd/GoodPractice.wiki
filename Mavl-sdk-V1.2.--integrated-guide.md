@@ -679,13 +679,35 @@ Add follows code into Application.onCreate().
     }
 ```
 
+#### 6.8 Criteo supported
+
+If add Criteo supported, do as following, if not, ignore step 6.8.
+
+#### 6.8.1 Add supported libs.
+
+copy criteo-support-release-1.0.0-202001081510.aar + criteo_v3.2.2.aar files into project
+
+``` groovy
+android {
+    dependencies {
+        
+        ...
+        // Add for Criteo
+        implementation (name:'criteo_v3.2.2', ext:'aar')
+        implementation (name:'criteo-support-release-1.0.0-202001081510', ext:'aar')
+    	// End for Criteo supported.
+        ...
+    
+    }
+}
+```
 
 
 ### 7. Problems
 
 #### 7.1 升级com.loopj.android:android-async-http:1.4.9, 之后async http接口有变化，需要进行适配。
 
-#### 7.2 如果在项目中使用 ZXing sdk.  在main source build.gradle中使用以下FB引用方式
+#### 7.2 如果在项目中使用 ZXing SDK.  在main source build.gradle中使用以下FB引用方式
 
 ``` Groovy
     /**
