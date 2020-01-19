@@ -701,7 +701,13 @@ android {
     }
 }
 ```
+#### 6.8.2 Add in proguard
 
+``` groovy
+# Start for Criteo
+-keep public class com.criteo.mediation.mopub.** { *; }
+# End for Criteo
+```
 
 ### 7. Problems
 
