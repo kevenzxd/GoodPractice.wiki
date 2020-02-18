@@ -685,7 +685,7 @@ If add Criteo supported, do as following, if not, ignore step 6.8.
 
 #### 6.8.1 Add supported libs.
 
-copy criteo-support-release-1.0.0-202001081510.aar + criteo_v3.2.2.aar files into project
+copy criteo-support-release-1.0.0-202001081510.aar + CriteoPublisherSdk_Android_v3.4.0_release.aar files into project
 
 ``` groovy
 android {
@@ -693,7 +693,7 @@ android {
         
         ...
         // Add for Criteo
-        implementation (name:'criteo_v3.2.2', ext:'aar')
+        implementation (name:'CriteoPublisherSdk_Android_v3.4.0_release', ext:'aar')
         implementation (name:'criteo-support-release-1.0.0-202001081510', ext:'aar')
     	// End for Criteo supported.
         ...
