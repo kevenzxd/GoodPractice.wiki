@@ -609,13 +609,18 @@ android {
         // Add for APS
 
         compile(name: 'DTBAndroidSDK-7.4.3', ext: 'aar')
-        compile(name: 'amazon-support-release-*.*.*', ext: 'aar')
+        implementation 'com.amazon.android:aps-sdk:8.2.1@aar'
 
     	// End for Smatto supported.
         ...
     
     }
 }
+```
+#### 6.5.2 Add proguard
+``` groovy
+-keep class com.amazon.device.ads.** { *; }
+-keep class com.adsdk.aps.** { *; }
 ```
 
 #### 6.6 Fyber supported
