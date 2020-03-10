@@ -133,6 +133,11 @@ android {
 <meta-data
             android:name="com.facebook.sdk.ApplicationId"
             android:value="@string/facebook_app_id" />
+
+<!-- adsdk_app_id: 此应用ADSDK的AppID，请向变现运营索取-->
+<meta-data
+            android:name="com.ad.sdk.appid"
+            android:value="@string/adsdk_app_id"/>
 ```
 
 #### 5.4 Add in AppApplication
@@ -140,7 +145,9 @@ android {
 ```Java
 @Override
 public void onCreate() {
-    MavlSdkManager.getInstance().initialize(Context);
+            AdSdkManager.getInstance()
+                .initialize(getApplicationContext(),
+                        () -> AdSdkLog.v("zzz onInitializationFinished "));
 }
 
 @Override
