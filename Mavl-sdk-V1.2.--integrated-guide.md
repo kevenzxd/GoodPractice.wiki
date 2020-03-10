@@ -606,7 +606,7 @@ If add APS supported, do as following, if not, ignore step 6.5.
 
 #### 6.5.1 Add supported libs.
 
-copy amazon-support-release-*.*.*.aar and DTBAndroidSDK-7.4.3.aar files into project
+copy amazon-support-release-*.*.*.aar and DTBAndroidSDK-8.2.1.aar files into project
 
 ``` groovy
 android {
@@ -615,7 +615,7 @@ android {
         ...
         // Add for APS
 
-        compile(name: 'DTBAndroidSDK-7.4.3', ext: 'aar')
+        compile(name: 'amazon-support-release-*.*.*', ext: 'aar')
         implementation 'com.amazon.android:aps-sdk:8.2.1@aar'
 
     	// End for Smatto supported.
