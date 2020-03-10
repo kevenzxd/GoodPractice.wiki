@@ -1,15 +1,19 @@
 集成AD SDK1.4.0以上版本。
 
-在Mopub中，创建一个Banner广告位，作为应用的AppId，关闭刷新时间，关闭MarketPlaced。
+在Mopub中，创建一个Banner广告位，作为应用的AppId，关闭刷新时间，关闭MarketPlaced。\n
 
 这个Banner广告位作为初始化配置的广告位。
 
 1. 初始化APS配置：
+
 1.1 创建Lineitem：
+
 Custom event class： com.mopub.mobileads.ApsConfigCustomBanner
+
 Custom event data： {Json}
 
 Sample:
+
 ``` Gson
 {
 	"appId": "aaaaaaaaaaaaaa",
@@ -48,6 +52,27 @@ Json结构：
 1.2 事件打点：
 
 
+Load_aps_banner_failed: Banner load failed.
+
+Load_aps_banner_success: Banner load success.
+
+Load_aps_banner_success_timeout: Banner result callback timeout.
+
+
+Load_aps_mrec_failed: Mrec load failed.
+
+Load_aps_mrec_success: Mrec load success.
+
+Load_aps_mrec_success_timeout: Mrec result callback timeout.
+
+
+Load_aps_full_failed: Interstitial load failed.
+
+Load_aps_full_success: Interstitial load success.
+
+Load_aps_full_success_timeout: Interstitial result callback timeout.
+
+No parameters.
+
 1.3 注意点
 1. 更改/删除，需要新的配置，而不是不配置。
-2. 
