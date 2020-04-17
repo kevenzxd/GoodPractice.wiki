@@ -663,20 +663,17 @@ If add Ogury supported, do as following, if not, ignore step 6.7.
 
 #### 6.7.1 Add supported libs.
 
-copy mopubevents-4.1.2.aar + ogury-4.3.6.aar files into project
+Maven repository
 
 ``` groovy
-android {
-    dependencies {
-        
-        ...
-        // Add for Ogury
-        compile(name: 'mopubevents-4.1.2', ext: 'aar')
-        compile(name: 'ogury-4.3.6', ext: 'aar')
-    	// End for Ogury supported.
-        ...
-    
+repositories {
+    maven {
+        url 'https://maven.ogury.co'
     }
+}
+dependencies {
+    implementation 'co.ogury:ogury-sdk:4.3.12'
+    implementation 'co.ogury:ogury-mediation-mopub:4.1.2'
 }
 
 ```
