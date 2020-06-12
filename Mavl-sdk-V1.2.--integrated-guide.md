@@ -663,17 +663,16 @@ If add Ogury supported, do as following, if not, ignore step 6.7.
 
 #### 6.7.1 Add supported libs.
 
-Maven repository
+Manual integration
+
+Download sdk from MavlArsenal
+: ogury-mediation-mopub-4.1.5.aar
+: ogury-sdk-4.7.2.aar
 
 ``` groovy
-repositories {
-    maven {
-        url 'https://maven.ogury.co'
-    }
-}
 dependencies {
-    implementation 'co.ogury:ogury-sdk:4.3.12'
-    implementation 'co.ogury:ogury-mediation-mopub:4.1.2'
+    implementation(name: 'ogury-sdk-4.7.2', ext: 'aar')
+    implementation(name: 'ogury-mediation-mopub-4.1.5', ext: 'aar')
 }
 
 ```
