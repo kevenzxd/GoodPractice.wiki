@@ -61,7 +61,7 @@ Custom event data: {"GDPR_supported":"true"}
 
 参数说明：
 
-GDPR_supported： 获取到此配置的用户，是否为Mopub判断的欧洲用户。
+GDPR_supported： 获取到此配置的用户，是否为Mopub判断的GDPR用户。
 
 #### 2.3 Ogury 配置：
 
