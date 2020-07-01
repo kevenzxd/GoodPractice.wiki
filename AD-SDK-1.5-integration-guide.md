@@ -60,8 +60,8 @@ repositories {
 }
 android {
     dependencies {
-        implementation(name: 'adsdk-release-1.5.1-202006241752', ext: 'aar')
-            // AD sdk -- begin + Proguard
+
+        // AD sdk -- begin + Proguard
         implementation(name: 'adsdk-release-1.5.1-202006241752', ext: 'aar')
         implementation 'com.mopub.volley:mopub-volley:2.1.0'// Mopub 5.10.0
         implementation 'com.google.android.exoplayer:exoplayer:2.10.3'// Mopub 5.10.0
