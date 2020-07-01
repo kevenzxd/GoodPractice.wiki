@@ -46,8 +46,7 @@ allprojects {
 ### 2. 下载广告SDK基础文件
 
 下载链接： 
-git@github.com:KKMobile/MavlArsenal.git/Android/Ad_Sdk/Mopub/Libs_For_ADSDK_V1.5.1
-branch：master
+https://github.com/KKMobile/MavlArsenal/tree/master/Android/Ad_Sdk/Mopub/Libs_For_ADSDK_V1.5.1
 
 ADSDK: adsdk-release-1.5.1-202006241752.aar
 
