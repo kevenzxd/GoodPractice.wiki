@@ -112,7 +112,7 @@ android {
 2. Applovin （需要在产品中，初始化Demand，向变现运营同事索要AppID，并在Manifest中配置）
 3. AppMonet (需要添加Proguard文件）
 4. ChartBoost
-5. Criteo
+5. Criteo (需要添加Proguard文件）
 6. Fyber (需要添加Proguard文件）
 7. Ogury
 8. Smaato (需要添加Proguard文件）
