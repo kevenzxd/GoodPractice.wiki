@@ -121,7 +121,7 @@ android {
 9. Tapjoy (需要添加Proguard文件）
 10. Unity
 11. Verizon (需要添加Proguard文件）
-12. Vungle (需要添加Proguard文件）
+12. PubNative (需要添加Proguard文件， 如果minSdkVersion小于19，需要添加overrideLibrary)
 
 以上Demand需要在示例项目中下载，具体集成方式参考Sample Code。
 
