@@ -18,7 +18,7 @@
 
 注意：以下集成问文档为广告SDK中必须的操作部分，如果在现有项目中，有其他依赖，验证没有问题之后，可以删除。
 
-AdSDK 1.5.1 版本需要 app 支持 AndroidX
+AdSDK 1.5 + 版本需要 app 支持 AndroidX
 
 ### 1. 更新项目build.gradle文件
 
@@ -48,9 +48,9 @@ allprojects {
 ### 2. 下载广告SDK基础文件
 
 下载链接： 
-https://github.com/KKMobile/MavlArsenal/tree/master/Android/Ad_Sdk/Mopub/Libs_For_ADSDK_V1.5.1
+https://github.com/KKMobile/MavlArsenal/tree/master/Android/Ad_Sdk/Mopub/Libs_For_ADSDK_V1.5.3
 
-ADSDK: adsdk-release-1.5.1-202006241752.aar
+ADSDK: adsdk-release-1.5.3-202007141439.aar
 
 ### 3. 添加ADSDK到项目中
 
@@ -64,7 +64,7 @@ android {
     dependencies {
 
         // AD sdk -- begin + Proguard
-        implementation(name: 'adsdk-release-1.5.1-202006241752', ext: 'aar')
+        implementation(name: 'adsdk-release-1.5.3-202007141439', ext: 'aar')
         implementation 'com.mopub.volley:mopub-volley:2.1.0'// Mopub 5.10.0
         implementation 'com.google.android.exoplayer:exoplayer:2.10.3'// Mopub 5.10.0
         // AD sdk -- end
