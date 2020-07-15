@@ -20,3 +20,6 @@
 
 ### 集成注意点
 * [实现广告注意点](https://github.com/kevenzxd/GoodPractice/wiki/AD-SDK-%E6%B3%A8%E6%84%8F%E7%82%B9)
+
+### 附加功能集成
+* [Android-GDPR集成方案](https://github.com/kevenzxd/GoodPractice/wiki/AD-SDK-GDPR%E6%94%AF%E6%8C%81---Android)
