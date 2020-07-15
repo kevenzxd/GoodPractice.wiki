@@ -11,6 +11,10 @@
 * [Mavl sdk V1.4 integrated guide](https://github.com/kevenzxd/GoodPractice/wiki/Mavl-SDK-1.4.*-integration-guide)
 * [Mavl sdk V1.5 integrated guide](https://github.com/kevenzxd/GoodPractice/wiki/AD-SDK-1.5-integration-guide)
 
+### SDK Change log
+* [Mavl ADSDK Change log](https://github.com/kevenzxd/GoodPractice/wiki/AD-SDK-Change--Log)
+
+
 ### Operation Guide
 * [Configuration for ADSDK V1.5.1](https://github.com/kevenzxd/GoodPractice/wiki/AdSDK-Initial-config-Server-Side---1.5.1)
 
